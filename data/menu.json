@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Americano",
+    "price": 450,
+    "category": "Coffee",
+    "rating": 4.5,
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1521305916504-4a1121188589?w=900"
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "price": 550,
+    "category": "Coffee",
+    "rating": 4.7,
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900"
+  },
+  {
+    "id": 3,
+    "name": "Latte",
+    "price": 580,
+    "category": "Coffee",
+    "rating": 4.6,
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=900"
+  },
+  {
+    "id": 4,
+    "name": "Mocha",
+    "price": 620,
+    "category": "Coffee",
+    "rating": 4.4,
+    "available": false,
+    "image": "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=900"
+  },
+  {
+    "id": 5,
+    "name": "Matcha Latte",
+    "price": 650,
+    "category": "Tea",
+    "rating": 4.3,
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1517705008128-361805f42e86?w=900"
+  },
+  {
+    "id": 6,
+    "name": "Iced Lemon Tea",
+    "price": 420,
+    "category": "Tea",
+    "rating": 4.2,
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1528823872057-9c018a7a7553?w=900"
+  },
+  {
+    "id": 7,
+    "name": "Chocolate Croissant",
+    "price": 380,
+    "category": "Bakery",
+    "rating": 4.6,
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=900"
+  },
+  {
+    "id": 8,
+    "name": "Cheesecake Slice",
+    "price": 520,
+    "category": "Dessert",
+    "rating": 4.8,
+    "available": true,
+    "image": "https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=900"
+  }
+]

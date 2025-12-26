@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | Coffee House</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="brand">☕ Coffee House</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="menu.html">Menu</a>
+      </nav>
+      <button id="themeBtn" class="btn btn-ghost" type="button">🌙</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-head">
+        <h2>Menu</h2>
+        <p class="muted">Menu items are loaded using <b>fetch()</b> from <code>data/menu.json</code>.</p>
+      </div>
+
+      <div class="toolbar card">
+        <input id="searchInput" class="input" type="text" placeholder="Search menu (e.g., latte, cake)..." />
+
+        <select id="categoryFilter" class="input">
+          <option value="All">All Categories</option>
+          <option value="Coffee">Coffee</option>
+          <option value="Tea">Tea</option>
+          <option value="Bakery">Bakery</option>
+          <option value="Dessert">Dessert</option>
+        </select>
+
+        <select id="sortFilter" class="input">
+          <option value="default">Sort</option>
+          <option value="low">Price: Low → High</option>
+          <option value="high">Price: High → Low</option>
+          <option value="rating">Rating: High → Low</option>
+        </select>
+
+        <label class="checkbox">
+          <input id="availableOnly" type="checkbox" />
+          Available only
+        </label>
+
+        <button id="resetBtn" class="btn btn-secondary" type="button">Reset</button>
+      </div>
+
+      <div class="layout">
+        <section>
+          <div id="statusText" class="muted small"></div>
+          <div id="menuContainer" class="grid-cards"></div>
+        </section>
+
+        <aside class="cart card">
+          <div class="cart-head">
+            <h3>🛒 Cart</h3>
+            <button id="clearCartBtn" class="btn btn-ghost" type="button">Clear</button>
+          </div>
+
+          <div id="cartItems" class="cart-items"></div>
+
+          <div class="cart-summary">
+            <div class="row">
+              <span>Total Items</span>
+              <b id="totalItems">0</b>
+            </div>
+            <div class="row">
+              <span>Total Price</span>
+              <b id="totalPrice">¥0</b>
+            </div>
+
+            <hr />
+
+            <form id="checkoutForm">
+              <label class="label">Name</label>
+              <input id="custName" class="input" placeholder="Your name" />
+
+              <label class="label">Phone</label>
+              <input id="custPhone" class="input" placeholder="e.g., 090-1234-5678" />
+
+              <button class="btn btn-primary w-100" type="submit">Checkout</button>
+              <p id="checkoutMsg" class="small"></p>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Coffee House</span>
+      <span class="muted">AJAX + DOM + Events</span>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
